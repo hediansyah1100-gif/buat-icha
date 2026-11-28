@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kado Virtual untuk Icha</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="scr on" id="s-open">
+  <div class="for">Untuk Icha 🍓</div>
+  <h1>Press the Envelope</h1>
+  <div class="env" onclick="go('s-photos')"><i>♥</i></div>
+  <p class="hint">Ketuk amplop untuk kejutan</p>
+</section>
+
+<section class="scr" id="s-photos">
+  <div style="height:24px"></div>
+  <div class="env-photos" data-n="5" data-ph="3,4,6,0,1"></div>
+  <p class="hint">Ketuk foto untuk menggantinya</p>
+  <button class="back" onclick="go('s-menu')">Lanjut ➜</button>
+</section>
+
+<section class="scr" id="s-menu">
+  <h1>Choose the Surprise</h1>
+  <div class="menu">
+    <button onclick="go('s-letter')"><span>💌</span>Journey</button>
+    <button onclick="go('s-moment')"><span>📸</span>Moment</button>
+    <button onclick="go('s-play')"><span>🎵</span>Playlist</button>
+    <button onclick="go('s-gift')"><span>🎁</span>Gift</button>
+  </div>
+</section>
+
+<section class="scr" id="s-moment">
+  <h2>Our Moments</h2>
+  <div class="grid" data-n="8" data-cls="pola" data-ph="4,0,3,5,1,6,2,7"></div>
+  <button class="back" onclick="go('s-menu')">‹ BACK</button>
+</section>
+
+<section class="scr" id="s-letter">
+  <h2>Hey Lovee</h2>
+  <div class="letter" contenteditable="true">ini kata hati dari Hedi.<br><br>Aku sayang kamu, lebih dari yang mungkin bisa aku tunjukkan lewat kata-kata atau tindakan sederhana setiap harinya. ya mungkin aku tidak sesempurna seperti masa lalumu tapi aku berusaha yang terbaik, Terima kasih karena sudah hadir dan menjadi bagian dari hidup aku orang  ganteng ini, sebelum kita deket mungkin hedi ini terasa dingin dan cool😎. Aku mungkin nggak selalu sempurna dalam mencintaimu, kadang masih banyak kurangnya wajar manusia bukan nabi, masih sering membuat kesalahan, walaupun kita dekat baru 1bulan kek rasanya senang di perhatiin ya mungkin karna first time jadi agak ke pedean si. Di tengah semua kesibukan, masalah, dan hal-hal yang datang berganti, kamu tetap menjadi seseorang yang selalu ingin aku temui walaupun lewat telpon wkwkw, Aku nggak tahu apa yang akan terjadi di masa depan, tapi selama aku masih punya kesempatan, aku akan terus memilih kamu, terus mendoakan yang terbaik untukmu, dan terus berusaha menjadi tempat yang nyaman saat dunia terasa melelahkan. Jadi kalau suatu hari kamu ragu, ingatlah bahwa ada seseorang yang selalu menyimpan namamu dalam doa dan selalu berharap kamu baik-baik saja. Aku sayang kamu, hari ini, besok, dan selama hatiku masih mampu mencintai. 🤍🌷✨</div>
+  <div class="grid" data-n="1" data-cls="frame" data-ph="1" style="grid-template-columns:60%;justify-content:center"></div>
+  <p class="hint">Teks surat bisa diketuk &amp; diedit</p>
+  <button class="back" onclick="go('s-menu')">‹ BACK</button>
+</section>
+
+<section class="scr" id="s-play">
+  <h2>Our Playlist</h2>
+  <div class="player">
+    <b id="t">You</b>
+    <div>LANY</div>
+    <div class="bar"><i id="pb"></i></div>
+    <button class="pbtn" id="pp" onclick="toggle()">▶</button>
+    <div class="hint" style="margin:8px 0 0;color:#fff"><label style="text-decoration:underline;cursor:pointer">Pasang file lagu<input type="file" accept="audio/*" style="display:none" onchange="pickSong(event)"></label></div>
+  </div>
+  <div class="row" data-n="3" data-cls="frame" data-ph="3,7,0"></div>
+  <button class="back" onclick="go('s-menu')">‹ BACK</button>
+</section>
+
+<section class="scr" id="s-gift">
+  <div class="gift" id="g" onclick="openGift()">🎁</div>
+  <div class="msg" id="m">Kamu adalah hadiah terbaikku sayang!💖</div>
+  <br><button class="back" onclick="go('s-menu')">‹ BACK</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
