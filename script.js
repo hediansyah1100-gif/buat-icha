@@ -17,7 +17,7 @@ function mk(box){
     box.appendChild(l);
   }
 }
-var PH=["images/foto1.jpg", "images/foto2.jpg", "images/foto3.jpg", "images/foto4.jpg", "images/foto5.jpg", "images/foto6.jpg", "images/foto7.jpg", "images/foto8.jpg"];
+var PH=["Foto1.jpg", "Foto2.jpg", "Foto3.jpg", "Foto4.jpg", "Foto5.jpg", "Foto6.jpg", "Foto7.jpg", "Foto8.jpg"];
 document.querySelectorAll('[data-n]').forEach(function(b){
   mk(b);
   var ph=(b.dataset.ph||'').split(',');
