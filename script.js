@@ -17,7 +17,7 @@ function mk(box){
     box.appendChild(l);
   }
 }
-var PH=["Foto1.jpg", "Foto2.jpg", "Foto3.jpg", "Foto4.jpg", "Foto5.jpg", "Foto6.jpg", "Foto7.jpg", "Foto8.jpg"];
+var PH=["foto1.jpg","foto2.jpg","foto3.jpg","foto4.jpg","foto5.jpg","foto6.jpg","foto7.jpg","foto8.jpg"];
 document.querySelectorAll('[data-n]').forEach(function(b){
   mk(b);
   var ph=(b.dataset.ph||'').split(',');
@@ -34,7 +34,7 @@ function petals(){
   }
 }
 var playing=false,pr=0,iv;
-var au=new Audio('new Audio('you.mp3')');au.loop=true;
+var au=new Audio('you.mp3');au.loop=true;
 au.onplay=function(){document.getElementById('pp').textContent='❚❚';clearInterval(iv);iv=setInterval(function(){document.getElementById('pb').style.width=(au.duration?au.currentTime/au.duration*100:0)+'%'},300)};
 au.onpause=function(){document.getElementById('pp').textContent='▶';clearInterval(iv)};
 function toggle(){
