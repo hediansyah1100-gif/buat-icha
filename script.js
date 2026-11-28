@@ -34,7 +34,7 @@ function petals(){
   }
 }
 var playing=false,pr=0,iv;
-var au=new Audio('music/you.mp3');au.loop=true;
+var au=new Audio('new Audio('you.mp3')');au.loop=true;
 au.onplay=function(){document.getElementById('pp').textContent='❚❚';clearInterval(iv);iv=setInterval(function(){document.getElementById('pb').style.width=(au.duration?au.currentTime/au.duration*100:0)+'%'},300)};
 au.onpause=function(){document.getElementById('pp').textContent='▶';clearInterval(iv)};
 function toggle(){
